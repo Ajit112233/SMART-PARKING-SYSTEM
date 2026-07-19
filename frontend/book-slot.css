@@ -1,0 +1,205 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+}
+
+/* Header */
+
+.header {
+  background-color: #007BFF;
+  color: #fff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 50%;
+  margin: 0;
+  transform: translateX(-50%);
+  letter-spacing: 1px;
+}
+
+.material-symbols-outlined {
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  padding: 10px;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.header .material-symbols-outlined:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Car Image */
+.car-section {
+  display: flex;
+  justify-content: center;
+  margin: 25px 0;
+}
+
+/* Booking Section */
+.booking-section {
+  background: white;
+  padding: 30px;
+  margin: 25px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-radius: 15px;
+}
+
+.booking-section h2 {
+  margin-bottom: 25px;
+  font-size: 30px;
+  color: #007BFF;
+  font-weight: 600;
+}
+
+.booking-section h2 span {
+  margin-left: 10px;
+  font-size: 26px;
+}
+
+.booking-section label {
+  display: block;
+  margin-top: 25px;
+  margin-bottom: 5px;
+  font-size: 20px;
+  color: #555;
+  font-weight: 500;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  background: #f0f2f5;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-top: 5px;
+  border: 1px solid #b0bec5;
+  transition: 0.3s;
+}
+
+.input-box:focus-within {
+  background: #ffffff;
+  border-color: #1a73e8;
+  box-shadow: 0px 0px 7px rgba(26, 115, 232, 0.4);
+}
+
+/* Inside input effect */
+.input-box input,
+.input-box select {
+  border: none;
+  background: none;
+  outline: none;
+  font-size: 18px;
+  width: 100%;
+}
+
+.input-box .icon {
+  margin-right: 10px;
+  font-size: 18px;
+  color: #555;
+}
+
+.input-box span {
+  margin-right: 12px;
+  font-size: 25px;
+}
+
+.input-box input {
+  border: none;
+  background: none;
+  outline: none;
+  font-size: 16px;
+  flex: 1;
+}
+
+/* Range slider */
+input[type=range] {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #777;
+}
+
+.slot-box {
+  background: #1976D2;
+  color: white;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  border-radius: 10px;
+  width: 80px;
+  padding: 8px 0;
+  margin: 10px 0;
+}
+
+p {
+  font-size: 20px;
+  color: #555;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: 600;
+  color: #DC3545;
+  margin-bottom: 20px;
+}
+
+.pay-btn {
+  background: #1976D2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  padding: 19px;
+  font-size: 27px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pay-btn:hover {
+  background: #5b8dc9;
+}
+
+/* Car moving animation */
+
+.car-img {
+  width: 350px;
+  position: relative;
+  animation: carEntry 3s ease-out forwards;
+}
+
+@keyframes carEntry {
+  0% {
+    transform: translateX(-150%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
